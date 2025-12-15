@@ -1,0 +1,1 @@
+Develop a Windows Forms application using VB.NET that interactively adjusts the form's opacity. The program iteratively decreases the transparency level and prompts the user via a dialog box to either confirm the current level or continue increasing the transparency.

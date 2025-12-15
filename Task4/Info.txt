@@ -1,0 +1,1 @@
+This is a simple python code explains how to deal with an array of objects

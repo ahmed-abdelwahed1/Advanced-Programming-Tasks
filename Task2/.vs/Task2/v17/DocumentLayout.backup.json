@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\02-Areas\\Study\\Level 03 - First Semester\\Advanced Programming\\Project\\Task2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B256AD-B570-4AA5-8BAB-13ECCE07AD4C}|Task2.vbproj|f:\\02-areas\\study\\level 03 - first semester\\advanced programming\\project\\task2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{15B256AD-B570-4AA5-8BAB-13ECCE07AD4C}|Task2.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B256AD-B570-4AA5-8BAB-13ECCE07AD4C}|Task2.vbproj|f:\\02-areas\\study\\level 03 - first semester\\advanced programming\\project\\task2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{15B256AD-B570-4AA5-8BAB-13ECCE07AD4C}|Task2.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "F:\\02-Areas\\Study\\Level 03 - First Semester\\Advanced Programming\\Project\\Task2\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "F:\\02-Areas\\Study\\Level 03 - First Semester\\Advanced Programming\\Project\\Task2\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-15T03:39:05.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "F:\\02-Areas\\Study\\Level 03 - First Semester\\Advanced Programming\\Project\\Task2\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "F:\\02-Areas\\Study\\Level 03 - First Semester\\Advanced Programming\\Project\\Task2\\Form1.vb [Design]",
+              "RelativeToolTip": "Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-15T03:38:39.03Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

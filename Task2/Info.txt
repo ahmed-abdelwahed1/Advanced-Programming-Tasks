@@ -1,0 +1,1 @@
+Create a visual effect where the form gradually fades out to transparency and then automatically fades back in to full opacity using iterative loops.

@@ -1,0 +1,16 @@
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\bin\Debug\net8.0-windows\Task2.exe
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\bin\Debug\net8.0-windows\Task2.deps.json
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\bin\Debug\net8.0-windows\Task2.runtimeconfig.json
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\bin\Debug\net8.0-windows\Task2.dll
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\bin\Debug\net8.0-windows\Task2.pdb
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.Form1.resources
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.vbproj.GenerateResource.cache
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.GeneratedMSBuildEditorConfig.editorconfig
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.AssemblyInfoInputs.cache
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.AssemblyInfo.vb
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.vbproj.CoreCompileInputs.cache
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.dll
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\refint\Task2.dll
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.pdb
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\Task2.genruntimeconfig.cache
+F:\02-Areas\Study\Level 03 - First Semester\Advanced Programming\Project\Task2\obj\Debug\net8.0-windows\ref\Task2.dll
